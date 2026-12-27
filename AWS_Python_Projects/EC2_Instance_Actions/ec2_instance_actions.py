@@ -6,9 +6,8 @@ For example:
 3. Stopping the EC2 Instance.
 4. Terminating the EC2 Instance.
 and so on ...
+I am doing a Test change change here to learn git.
 '''
-
-
 
 import time
 import boto3
